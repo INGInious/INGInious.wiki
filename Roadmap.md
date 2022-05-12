@@ -10,8 +10,8 @@ Want to give us a hand??
  - [Discuss](https://github.com/UCL-INGI/INGInious/discussions): Let's talk serious business.
  - [Mailinglist](https://sympa-2.sipr.ucl.ac.be/sympa/info/inginious): Prefer emails? No problemo!
 
-## Short term - what we're working on now  ![tada](https://github.githubassets.com/images/icons/emoji/unicode/1f389.png =100x100)
+## Short term - what we're working on now! <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" alt="cake" width="20" height="20"/>
 
-## Medium term - what we're working on next!  ![cake](https://github.githubassets.com/images/icons/emoji/unicode/1f370.png =100x100)
+## Medium term - what we're working on next! <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f370.png" width="20" height="20"/>
 
-## Longer term items - working on this soon!  ![fast_forward](https://github.githubassets.com/images/icons/emoji/unicode/23e9.png =100x100)
+## Longer term items - working on this soon!  <img src="https://github.githubassets.com/images/icons/emoji/unicode/23e9.png" width="20" height="20"/>

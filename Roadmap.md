@@ -10,6 +10,7 @@ Want to give us a hand??
  - [Good first issues](https://github.com/UCL-INGI/INGInious/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22): This is a good place to start if you're new to the project. 
  - [Bugs](https://github.com/UCL-INGI/INGInious/issues?q=is%3Aopen+is%3Aissue+label%3ABug): Confident about your INGInious skills? Here are some urgent matters.
  - [Discuss](https://github.com/UCL-INGI/INGInious/discussions): Let's talk serious business.
+ - [Mailinglist](https://sympa-2.sipr.ucl.ac.be/sympa/info/inginious): Prefer emails? No problemo!
 
 ## Short term - what we're working on now  ![tada](https://github.githubassets.com/images/icons/emoji/unicode/1f389.png)
 

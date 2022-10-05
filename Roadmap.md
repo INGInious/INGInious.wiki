@@ -11,6 +11,9 @@ Want to give us a hand??
  - [Mailinglist](https://sympa-2.sipr.ucl.ac.be/sympa/info/inginious): Prefer emails? No problemo!
 
 ## Short term - what we're working on now! <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" alt="cake" width="20" height="20"/>
+### [*Task testing*](https://github.com/UCL-INGI/INGInious/milestone/6)
+The grader of a task should show a consistent behavior over time, even after modifications of the task or the update of its environment.
+Such consistency is verified by re-running previous submissions of a task and comparing the previous and current grading. The development of this feature is tracked in its own [milestone](https://github.com/UCL-INGI/INGInious/milestone/6).
 
 ## Medium term - what we're working on next! <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f370.png" width="20" height="20"/>
 

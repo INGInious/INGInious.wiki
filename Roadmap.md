@@ -15,6 +15,9 @@ Want to give us a hand??
 The grader of a task should show a consistent behavior over time, even after modifications of the task or the update of its environment.
 Such consistency is verified by re-running previous submissions of a task and comparing the previous and current grading. The development of this feature is tracked in its own [milestone](https://github.com/UCL-INGI/INGInious/milestone/6).
 
+### [*Tests*](https://github.com/UCL-INGI/INGInious/tree/tests)
+As most of the growing project, INGInious have to develop its tests to make sure that new features don't break the good behavior of the existing code base. To contribute to tests writing, just add content to the dedicated [branch](https://github.com/UCL-INGI/INGInious/tree/tests)
+
 ## Medium term - what we're working on next! <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f370.png" width="20" height="20"/>
 
 ## Longer term items - working on this soon!  <img src="https://github.githubassets.com/images/icons/emoji/unicode/23e9.png" width="20" height="20"/>

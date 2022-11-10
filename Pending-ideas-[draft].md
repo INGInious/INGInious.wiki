@@ -7,3 +7,5 @@ These are some keywords ideas that were written down over time and needs to be d
 - Refactor code to allow easy unit testing. That means isolating logic and rendering to the max and concentrate on logic testing first.
 - Better handling of server protocol in init script (integrated, FCGI, WSGI, ...)
 - Allow for rich feedback: returning files to the student in a proper and clean way, instead of base64 links, adding additional JS for animated feedback...
+- Allow course administrators to see what audiences/groups the users belongs to from the main user page (#253).
+- Automatic student assignements to groups

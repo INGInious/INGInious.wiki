@@ -37,3 +37,5 @@ Tasks and courses are currently stored on disk at the Frontend side and must be 
 This feature is not entirely planned yet and is discussed [here](https://github.com/UCL-INGI/INGInious/discussions/883). Once the required work will be clearly defined, the feature will be tracked in its own milestone.
 
 ## Longer term items - working on this soon!  <img src="https://github.githubassets.com/images/icons/emoji/unicode/23e9.png" width="20" height="20"/>
+
+### Investigate appropriate usage of Docker networks instead of sockets copies for `run_student`
